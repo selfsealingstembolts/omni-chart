@@ -1,6 +1,6 @@
 dependencies:
 - name: omni
   repository: oci://ghcr.io/siderolabs/charts
-  version: 2.14.1
-digest: sha256:9644e72ce1d30c15fdcc82226df975a5a0e8f698fe30f350f8171ada0ed5b251
-generated: "2026-12-01T08:24:23.175877539Z"
+  version: 2.14.2
+digest: sha256:48add7847356f1fd8c057920761366d2b27e1dea9ae421cdaf0a158881cecc7e
+generated: "2026-12-08T08:07:17.770383778Z"
